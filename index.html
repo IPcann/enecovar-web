@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ENECOVAR · De los residuos a los recursos</title>
+  <meta name="description" content="ENECOVAR: planta de reciclaje de plástico en el Polígono Industrial SEPES de Cuenca.">
+  <link rel="icon" href="img/logotipo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="#inicio" class="cabecera__marca">
+        <img src="img/logotipo.jpg" alt="ENECOVAR" width="120" height="68">
+      </a>
+      <nav class="menu" aria-label="Menú principal">
+        <a href="#video">Vídeo</a>
+        <a href="#nosotros">Quiénes somos</a>
+        <a href="#proceso">Cómo reciclamos</a>
+        <a href="#planta">La planta</a>
+        <a href="#inversion">Inversión</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- PORTADA + VÍDEO -->
+    <section id="inicio" class="portada">
+      <div class="contenedor">
+        <p class="portada__antetitulo">Proyecto de empresa · Cuenca</p>
+        <h1>De los residuos <span>a los recursos</span></h1>
+        <p class="portada__texto">ENECOVAR reciclará plástico de envases con inteligencia artificial, energía solar y agua reutilizada. Sin quemar nada y sin emisiones a la atmósfera.</p>
+
+        <div id="video" class="video">
+          <video controls playsinline preload="metadata" poster="img/portada.jpg">
+            <source src="video/enecovar-presentacion.mp4" type="video/mp4">
+            <track src="video/subtitulos-es.vtt" kind="subtitles" srclang="es" label="Español">
+            Tu navegador no puede reproducir este vídeo.
+          </video>
+        </div>
+        <p class="video__pie">Vídeo de presentación de ENECOVAR · 4 minutos</p>
+      </div>
+    </section>
+
+    <!-- CIFRAS -->
+    <section class="cifras" aria-label="ENECOVAR en cifras">
+      <div class="contenedor cifras__rejilla">
+        <div><strong>1.000.000 €</strong><span>de inversión por fases</span></div>
+        <div><strong>1.000 m²</strong><span>de nave propia en Cuenca</span></div>
+        <div><strong>3.200 t</strong><span>de plástico reciclado el año 3</span></div>
+        <div><strong>14</strong><span>empleos en el tercer año</span></div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="nosotros" class="seccion">
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="antetitulo">Quiénes somos</p>
+          <h2>Una empresa nueva para un problema de siempre</h2>
+          <p>Cada día tiramos envases de plástico que, si nadie los recicla, se quedan en el vertedero durante cientos de años. ENECOVAR es una empresa recién fundada que recogerá ese plástico, lo separará con inteligencia artificial y lo convertirá en materia prima para fabricar nuevos productos.</p>
+          <p><strong>Misión:</strong> transformar los residuos de plástico en materia prima de calidad, sin contaminar el aire y creando empleo en Cuenca.</p>
+          <p><strong>Visión:</strong> ser en cinco años la planta de referencia en reciclaje de plástico de Castilla-La Mancha.</p>
+        </div>
+        <figure class="fundadores">
+          <img src="img/fundadores.jpg" alt="Los tres socios fundadores de ENECOVAR" loading="lazy">
+          <figcaption>
+            <span><strong>Adewale O.O.</strong> Operaciones y Robótica</span>
+            <span><strong>Yohana B.G.</strong> Comercial y Gestión</span>
+            <span><strong>Arturo V.A.</strong> Tecnología y Datos</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="antetitulo">Cómo reciclamos</p>
+        <h2>Cinco fases, de la puerta de entrada a la de salida</h2>
+        <p class="introduccion">Todo el proceso es mecánico y eléctrico: el plástico se separa, se tritura y se lava, pero no se quema ni se funde.</p>
+
+        <ol class="fases">
+          <li class="fase">
+            <div class="fase__foto"><img src="img/fase1-recepcion.jpg" alt="Recepción de residuos" loading="lazy" onerror="this.parentElement.remove()"></div>
+            <span class="fase__numero">1</span>
+            <h3>Recepción y pesaje</h3>
+            <p>Los camiones descargan los envases recogidos en empresas y ayuntamientos. Cada carga se pesa y se registra.</p>
+          </li>
+          <li class="fase">
+            <div class="fase__foto"><img src="img/fase2-separacion.jpg" alt="Separación con inteligencia artificial" loading="lazy" onerror="this.parentElement.remove()"></div>
+            <span class="fase__numero">2</span>
+            <h3>Separación con IA</h3>
+            <p>Cámaras y sensores reconocen cada envase por su tipo de plástico y lo apartan con un soplo de aire.</p>
+          </li>
+          <li class="fase">
+            <div class="fase__foto"><img src="img/fase3-lavado.jpg" alt="Trituración y lavado" loading="lazy" onerror="this.parentElement.remove()"></div>
+            <span class="fase__numero">3</span>
+            <h3>Trituración y lavado</h3>
+            <p>El plástico se tritura en escamas y se lava. El agua circula en circuito cerrado y se reutiliza.</p>
+          </li>
+          <li class="fase">
+            <div class="fase__foto"><img src="img/fase4-calidad.jpg" alt="Control de calidad" loading="lazy" onerror="this.parentElement.remove()"></div>
+            <span class="fase__numero">4</span>
+            <h3>Secado y calidad</h3>
+            <p>Las escamas se secan y se comprueba que están limpias y separadas por colores.</p>
+          </li>
+          <li class="fase">
+            <div class="fase__foto"><img src="img/fase5-almacen.jpg" alt="Almacén y expedición" loading="lazy" onerror="this.parentElement.remove()"></div>
+            <span class="fase__numero">5</span>
+            <h3>Almacenaje y venta</h3>
+            <p>El material se guarda en sacos y balas y se vende a fábricas que lo convierten en nuevos productos.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- LA PLANTA -->
+    <section id="planta" class="seccion">
+      <div class="contenedor">
+        <p class="antetitulo">La planta</p>
+        <h2>Polígono Industrial SEPES, Cuenca</h2>
+        <p class="introduccion">Una nave de 1.000 m² junto a la carretera de Motilla, con placas solares en la cubierta, maquinaria eléctrica y un centro de control con el gemelo digital de la planta.</p>
+
+        <div class="galeria">
+          <figure><div class="galeria__foto"><img src="img/nave-aerea.jpg" alt="Vista aérea de la nave" loading="lazy" onerror="this.closest(\'figure\').remove()"></div><figcaption>Vista aérea</figcaption></figure>
+          <figure><div class="galeria__foto"><img src="img/nave-interior.jpg" alt="Interior de la planta" loading="lazy" onerror="this.closest(\'figure\').remove()"></div><figcaption>La planta en funcionamiento</figcaption></figure>
+          <figure><div class="galeria__foto"><img src="img/oficina.jpg" alt="Oficina corporativa" loading="lazy" onerror="this.closest(\'figure\').remove()"></div><figcaption>Oficina corporativa</figcaption></figure>
+          <figure><div class="galeria__foto"><img src="img/centro-control.jpg" alt="Centro de control" loading="lazy" onerror="this.closest(\'figure\').remove()"></div><figcaption>Centro de control</figcaption></figure>
+        </div>
+
+        <ul class="sostenible">
+          <li><strong>Cero combustión</strong> No se quema ni se funde plástico.</li>
+          <li><strong>Energía solar</strong> Placas en toda la cubierta.</li>
+          <li><strong>Agua reutilizada</strong> Lavado en circuito cerrado.</li>
+          <li><strong>Inteligencia artificial</strong> Separación óptica y gemelo digital.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INVERSIÓN -->
+    <section id="inversion" class="seccion seccion--clara">
+      <div class="contenedor">
+        <p class="antetitulo">Inversión</p>
+        <h2>1.000.000 € en cuatro fases</h2>
+        <p class="introduccion">Los seis primeros meses se dedican a poner en marcha la planta. En el mes 7 se reciclará la primera tonelada de plástico.</p>
+
+        <div class="barras">
+          <div class="barra" style="--valor:38%"><span class="barra__nombre">Fase 1 · Constitución y nave <small>meses 1–2</small></span><span class="barra__relleno"></span><span class="barra__importe">380.000 €</span></div>
+          <div class="barra" style="--valor:10%"><span class="barra__nombre">Fase 2 · Reforma y placas solares <small>meses 3–4</small></span><span class="barra__relleno"></span><span class="barra__importe">100.000 €</span></div>
+          <div class="barra" style="--valor:41.5%"><span class="barra__nombre">Fase 3 · Maquinaria <small>meses 4–6</small></span><span class="barra__relleno"></span><span class="barra__importe">415.000 €</span></div>
+          <div class="barra" style="--valor:4.5%"><span class="barra__nombre">Fase 4 · Software y lanzamiento <small>mes 6</small></span><span class="barra__relleno"></span><span class="barra__importe">45.000 €</span></div>
+          <div class="barra barra--reserva" style="--valor:6%"><span class="barra__nombre">Reserva · Fondo de maniobra <small>desde el mes 7</small></span><span class="barra__relleno"></span><span class="barra__importe">60.000 €</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="img/logotipo.jpg" alt="ENECOVAR" width="110" height="62">
+      <p>ENECOVAR, S.L. · Polígono Industrial SEPES, Cuenca<br>
+      <small>De los residuos a los recursos</small></p>
+      <div class="pie__proyecto">
+        <strong>Proyecto</strong>
+        <span>Curso IFCT0013 · Herramientas para teletrabajo colaborativo</span>
+        <span>17/12/2026</span>
+        <span>Adewale O.O. · Yohana B.G. · Arturo V.A.</span>
+      </div>
+    </div>
+    <div class="contenedor pie__derechos">
+      © 2026 ENECOVAR. Todos los derechos reservados.
+    </div>
+  </footer>
+
+</body>
+</html>
